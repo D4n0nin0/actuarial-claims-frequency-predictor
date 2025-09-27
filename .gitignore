@@ -1,0 +1,46 @@
+# Crear archivo .gitignore con contenido específico
+cat > .gitignore << EOF
+# Datos
+data/raw/
+data/processed/
+models/
+*.csv
+*.parquet
+
+# Python
+__pycache__/
+*.py[cod]
+*\$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter
+.ipynb_checkpoints
+
+# MLflow
+mlruns/
+
+# Docker
+.docker/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Entornos virtuales
+venv/
+.venv/
+EOF
